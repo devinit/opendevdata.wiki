@@ -7,6 +7,27 @@
 * A **data-series** in the _JUDB_ is a collection of values describing a uniquely defined statistical or financial observation.
 * A **data record** in the _JUDB_ contains a single, observed numeric value defined at minimum by a data-series, a time_value and a space_value. ( eg. "The total population of Katakwi District in 2006 was 23000" describes a record with data-series = "Total population", time_value = "2006", space_value = "Katakwi District" and value = "23000")
 
+## JUDB Data fields
+
+* data-series_identifier
+* time_value
+* time_format
+* space_value
+* space_format
+* sector_value
+* sector_format
+* value
+
+## JUDB Data-Series Fields
+
+* data-series_identifier
+* title
+* unit_of_measure
+* data_source
+* notes
+* ...etc
+
+
 ## _JUDM_ Rules
 * Every data record MUST contain a **time_value** that MUST conform to the format specified by its **time_format**. (Valid formats are eg. year, quarter, month)
 * Every data record MUST contain a **space_value** that MUST conform to a valid, coded value specified by its **space_format**. (Valid formats are eg. Region, District, County, Sub-County, Parish, Village, Installation)
