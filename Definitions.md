@@ -1,4 +1,3 @@
-
 | Term | Abbrev | Definition |
 |-----|-----|-----|
 |OpenDevData |ODD |The data portal that contains 'unstructured'datasets and a Joined Up Database |
