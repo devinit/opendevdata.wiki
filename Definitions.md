@@ -1,4 +1,3 @@
-## Definitions
 
 | Term | Abbrev | Definition |
 |-----|-----|-----|
