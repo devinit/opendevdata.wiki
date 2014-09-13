@@ -1,33 +1,51 @@
 ## Definitions
 
-* **OpenDevData** (_ODD_) is our data portal that contains datasets and a Joined Up Database
-* The **Joined Up Data Model** _JUDM_ is a set of rules that must be conformed to in order for the joining up process to take place.
-* **Joined Up Database** (_JUDB_) refers to the repository that contains data the conforms to our joined up data model. 
-* A **dataset** is a standalone table of data uploaded to _ODD_. It is defined by the metadata entered when it is uploaded. It has no structural link to _JUDB_.
-* A **data-series** in the _JUDB_ is a collection of values describing a uniquely defined statistical or financial observation.
-* A **data record** in the _JUDB_ contains a single, observed numeric value defined at minimum by a data-series, a time_value and a space_value. ( eg. "The total population of Katakwi District in 2006 was 23000" describes a record with data-series = "Total population", time_value = "2006", space_value = "Katakwi District" and value = "23000")
+| Term | Abbrev | Definition |
+|-----|-----|-----|
+|OpenDevData |ODD |The data portal that contains 'unstructured'datasets and a Joined Up Database |
+|Joined Up Data Model|JUDM|A set of rules that must be conformed to in order for the joining up process to take place|
+|Joined Up Database|JUDB|The repository that contains data that conforms to the joined up data model.| 
+|Dataset| |A standalone table of data uploaded to _ODD_. It is defined by the metadata entered when it is uploaded. It has no structural link to _JUDB_.|
+|Data-series| |A collection of values in the _JUDB_ describing a uniquely defined statistical or financial observation|
+|Data record| |A single, observed numeric value stored in the _JUDB_ defined at minimum by a data-series identifier, a time_value and a space_value. ( eg. "The total population of Katakwi District in 2006 was 23000" describes a record with data-series = "Total population", time_value = "2006", space_value = "Katakwi District" and value = "23000")|
 
-## JUDB Data fields
+## Tables
 
-* dataset_identifier
-* data-series_identifier
-* time_value
-* time_format
-* space_value
-* space_format
-* sector_value
-* sector_format
-* value
+|Table Name|Description|
+|---|---|
+|Data|The database that conforms to _JUDM_ rules|
+|Data-Series|Metadata describing the 'topics' stored in the Data Table|
+|Datasets|Metadata describing all datasets (whether _JUDM_ compatible or not) uploaded to _ODD_|
 
-## JUDB Data-Series Fields
 
-* data-series_identifier
-* title
-* unit_of_measure
-* data_source
-* notes
-* ...etc
+## Data fields
 
+|Field|Format|Definition|
+|---|---|---|
+|dataset_identifier| |A key to a record in the Datasets table that explains the provenance of this data|
+|data-series_identifier|  | A key to a record in the Data-Series table that explains the topic that this record is an observation of|
+|time_value|  |The year, quarter, or month of this observation|
+|time_format|  |A code from a fixed list indicating the format of the time value|
+|space_value|  |The geographic scope of this observation. A code identifying a region, district, county, etc|
+|space_format|  |A code from a fixed list indicating the geographic definition of the space value|
+|value|  |The value of the observation|
+
+## Data-Series Fields
+
+|Field|Format|Definition|
+|---|---|---|
+|data-series_identifier
+|title
+|unit_of_measure
+|sector|
+|data_source
+|notes
+|...etc
+
+## Datasets Fields
+
+|Field|Format|Definition|
+|---|---|---|
 
 ## _JUDM_ Rules
 * Every data record MUST contain a **time_value** that MUST conform to the format specified by its **time_format**. (Valid formats are eg. year, quarter, month)
