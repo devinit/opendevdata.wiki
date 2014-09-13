@@ -1,4 +1,4 @@
-## Adding data to the _JUDB_
+
 * Data is added manually to the JUDB through importing all or part of dataset by means of an import wizard which will:
   * Identify a column in the dataset that contains a time_value
      * Specify the time_format of the column
