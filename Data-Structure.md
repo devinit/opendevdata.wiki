@@ -28,8 +28,7 @@
 |description|Text|A longer description providing a meaningful definition of the data-series|
 |unit_of_measure|A lookup value|A code defining the unit of measure used by all values in this data series|
 |sector_vocabulary|A lookup value|The sector vocabulary from which the _sector_ value is derived|
-|sector|A lookup value|A code 
-|data_source
+|sector|A lookup value|A code that defines the sector classification of this series|
 |notes
 |...etc
 
