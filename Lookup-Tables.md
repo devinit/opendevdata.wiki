@@ -28,6 +28,13 @@
 |UGXC|Uganda Shillings (Current)|
 |USDC|US Dollars (Current)|
 
+## Sector_Vocabulary
+
+|Code|Description|
+|---|---|
+|1|MTEF|
+
+
 ## MTEF Sector
 
 |Code|Description|
