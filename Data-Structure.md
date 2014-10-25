@@ -4,7 +4,7 @@
 |---|---|
 |JoinedUpDataset|The database (_document_) that conforms to _JUDM_ rules|
 |DataSeries|Metadata describing the 'topics' stored in the Data Table|
-|Datasets|Metadata describing all datasets (whether _JUDM_ compatible or not) uploaded to _ODD_|
+|Datasets (still-under-development)|Metadata describing all datasets (whether _JUDM_ compatible or not) uploaded to _ODD_|
 
 
 ## Data fields
