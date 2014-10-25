@@ -3,7 +3,7 @@
 |Table Name|Description|
 |---|---|
 |JoinedUpDataset|The database (_document_) that conforms to _JUDM_ rules|
-|Data-Series|Metadata describing the 'topics' stored in the Data Table|
+|DataSeries|Metadata describing the 'topics' stored in the Data Table|
 |Datasets|Metadata describing all datasets (whether _JUDM_ compatible or not) uploaded to _ODD_|
 
 
