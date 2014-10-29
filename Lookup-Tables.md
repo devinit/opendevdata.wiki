@@ -10,14 +10,16 @@
 
 |Code|Description|
 |---|---|
-|0|Country|
-|1|Region|
-|2|District|
-|3|County|
-|4|Sub-County|
-|5|Parish|
-|6|Village|
-|7|Installation (eg School or Clinic)|
+|A0|Country|
+|A1|Region|
+|A2|District|
+|A3|County|
+|A4|Sub-County|
+|A5|Parish|
+|P1|City|
+|P2|Town|
+|P3|Village|
+|P4|Installation (eg School or Clinic)|
 
 ## Unit_of_Measure
 
