@@ -1,4 +1,3 @@
-
 * Data is added manually to the JUDB through importing all or part of dataset by means of an import wizard which will:
   * Identify a column in the dataset that contains a time_value
      * Specify the time_format of the column
@@ -11,6 +10,3 @@
     * Either associate the column with an existing data-series
     * Or create a new data-series record with all necessary metadata
     * Validate that all values in column conform to unit of measure requirements
-  * If required, identify a column in the dataset that contains a sector_value 
-    * Specify the sector_format of the column
-    * Validate that all values conform to the sector_format
