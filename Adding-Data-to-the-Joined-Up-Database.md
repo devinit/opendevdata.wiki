@@ -35,3 +35,12 @@ Dataseries are identified. For each data series they can be faced with 2 options
 * Create a new data series
 
 [FYI: Dataseries can contain more than one joinedup dataset]
+
+**step 4**
+Utilities to convert to right formats
+
+**step 5**
+Validation
+
+**step 6**
+Import into database (or transition `pending` from `true` to `false`)
