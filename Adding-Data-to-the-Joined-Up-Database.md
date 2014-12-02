@@ -10,3 +10,25 @@
     * Either associate the column with an existing data-series
     * Or create a new data-series record with all necessary metadata
     * Validate that all values in column conform to unit of measure requirements
+
+
+## Workflow
+
+Step 1
+
+User chooses the types of Data
+
+
+Step  2
+
+User chooses the formats of data
+
+
+Step 3
+
+Dataseries are identified. User can be faced with 2 options:
+
+* Has someone created the dataseries? (search by friendly name)
+* Create a new data series
+
+[FYI: Dataseries can contain more than one joinedup dataset]
