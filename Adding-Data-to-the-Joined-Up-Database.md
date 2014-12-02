@@ -16,7 +16,10 @@
 
 Step 1
 
-User chooses the types of Data
+User chooses the types of Data. After choosing the types, there have to have at least 3 types:
+* time (one time)
+* space (one time)
+* dataseies (one or more)
 
 
 Step  2
