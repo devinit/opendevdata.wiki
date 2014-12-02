@@ -14,7 +14,7 @@
 
 ## Workflow
 
-Step 1
+**Step 1**
 
 User chooses the types of Data. After choosing the types, there have to have at least 3 types:
 * time (one time)
@@ -22,14 +22,14 @@ User chooses the types of Data. After choosing the types, there have to have at 
 * dataseies (one or more)
 
 
-Step  2
+**Step  2**
 
 User chooses the time and space formats of data
 
 
-Step 3
+**Step 3**
 
-Dataseries are identified. User can be faced with 2 options:
+Dataseries are identified. For each data series they can be faced with 2 options:
 
 * Has someone created the dataseries? (search by friendly name)
 * Create a new data series
