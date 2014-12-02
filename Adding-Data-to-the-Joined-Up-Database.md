@@ -21,7 +21,7 @@ User chooses the types of Data
 
 Step  2
 
-User chooses the formats of data
+User chooses the time and space formats of data
 
 
 Step 3
