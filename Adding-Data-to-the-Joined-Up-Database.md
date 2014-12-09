@@ -19,7 +19,7 @@
 User chooses the types of Data. After choosing the types, there has to be at least 3 types:
 * time (one time)
 * space (one time)
-* dataseies (one or more)
+* dataseries (one or more)
 
 
 **Step  2**
