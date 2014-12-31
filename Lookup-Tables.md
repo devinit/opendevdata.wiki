@@ -30,14 +30,8 @@
 |UGXC|Uganda Shillings (Current)|
 |USDC|US Dollars (Current)|
 
-## Sector_Vocabulary
 
-|Code|Description|
-|---|---|
-|1|MTEF|
-
-
-## MTEF Sector
+## Sector
 
 |Code|Description|
 |---|---|
@@ -58,3 +52,12 @@
 |15|Legislature|
 |16|Public Administration|
 |17|Interest Payments|
+|20|Population|
+
+## Sub-Sector
+
+|Sector|Code|Description|
+|---|---|---|
+|08|01|Health Care|
+|20|01|Population - General|
+|20|02|Causes of Death| 
