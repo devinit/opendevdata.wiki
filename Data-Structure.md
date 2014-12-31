@@ -23,14 +23,14 @@
 
 |Field|Format|Definition|
 |---|---|---|
-|data-series_identifier
+|data-series_identifier||Internal key|
 |title|Text|A summary description or title that is used to identify the data-series in query selections|
 |description|Text|A longer description providing a meaningful definition of the data-series|
-|unit_of_measure|A lookup value|A code defining the unit of measure used by all values in this data series|
-|sector_vocabulary|A lookup value|The sector vocabulary from which the _sector_ value is derived|
-|sector|A lookup value|A code that defines the sector classification of this series|
-|notes
-|...etc
+|unit_of_measure|A look-up value|A code defining the unit of measure used by all values in this data series|
+|sector|A look-up value|A code that defines the sector classification of this series|
+|sub-sector|A look-up value|A code that refines the sector classification of this series|
+|source|Text|A free text note on the source (or sources) of data|
+|note|Text|A free-text note for comments or explanations|
 
 ## Datasets Fields
 
