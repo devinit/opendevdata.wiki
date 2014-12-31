@@ -53,11 +53,3 @@
 |16|Public Administration|
 |17|Interest Payments|
 |20|Population|
-
-## Sub-Sector
-
-|Sector|Code|Description|
-|---|---|---|
-|8|1|Health Care|
-|20|1|Population - General|
-|20|2|Causes of Death| 
