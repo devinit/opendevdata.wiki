@@ -35,15 +35,15 @@
 
 |Code|Description|
 |---|---|
-|01|Agriculture| 
-|02|Lands, Housing and Urban Development|
-|03|Energy|
-|04|Works and Transport|
-|05|Information and Communication Technology|
-|06|Tourism, Trade and Industry|
-|07|Education|
-|08|Health|
-|09|Water and Environment|
+|1|Agriculture| 
+|2|Lands, Housing and Urban Development|
+|3|Energy|
+|4|Works and Transport|
+|5|Information and Communication Technology|
+|6|Tourism, Trade and Industry|
+|7|Education|
+|8|Health|
+|9|Water and Environment|
 |10|Social Development|
 |11|Security|
 |12|Justice, Law and Order|
@@ -58,6 +58,6 @@
 
 |Sector|Code|Description|
 |---|---|---|
-|08|01|Health Care|
-|20|01|Population - General|
-|20|02|Causes of Death| 
+|8|1|Health Care|
+|20|1|Population - General|
+|20|2|Causes of Death| 
