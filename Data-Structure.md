@@ -36,5 +36,10 @@
 
 |Field|Format|Definition|
 |---|---|---|
-
-
+|dataset_identifier||Internal key|
+|filename|Text|Name of uploaded file|
+|title|Text|A summary description or title that is used to identify the dataset in metadata queries|
+|description|Text|A longer description providing a meaningful definition of the dataset|
+|data-series|Text|A semi-colon delimited list of data series contributed to by this dataset|
+|source|Text|A free text note on the source (or sources) of data|
+|note|Text|A free-text note for comments or explanations|
