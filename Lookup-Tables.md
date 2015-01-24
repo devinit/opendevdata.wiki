@@ -6,7 +6,7 @@
 |Q|Quarterly|
 |M|Monthly|
 
-## Space_Format
+## Space_Format (corresponding to UBOS geocodes)
 
 |Code|Description|
 |---|---|
@@ -16,10 +16,8 @@
 |A3|County|
 |A4|Sub-County|
 |A5|Parish|
-|P1|City|
-|P2|Town|
-|P3|Village|
-|P4|Installation (eg School or Clinic)|
+|A6|Village|
+|00|Installation (eg School or Clinic) - place-holder - not currently defined|
 
 ## Unit_of_Measure
 
