@@ -6,7 +6,7 @@
 |Q|Quarterly|
 |M|Monthly|
 
-## Space_Format (corresponding to UBOS geocodes)
+## Areas and Locations (corresponding to UBOS geocodes)
 
 |Code|Description|
 |---|---|
@@ -28,26 +28,3 @@
 |UGXC|Uganda Shillings (Current)|
 |USDC|US Dollars (Current)|
 
-
-## Sector
-
-|Code|Description|
-|---|---|
-|1|Agriculture| 
-|2|Lands, Housing and Urban Development|
-|3|Energy|
-|4|Works and Transport|
-|5|Information and Communication Technology|
-|6|Tourism, Trade and Industry|
-|7|Education|
-|8|Health|
-|9|Water and Environment|
-|10|Social Development|
-|11|Security|
-|12|Justice, Law and Order|
-|13|Public Sector Management| 
-|14|Accountability|
-|15|Legislature|
-|16|Public Administration|
-|17|Interest Payments|
-|20|Population|
