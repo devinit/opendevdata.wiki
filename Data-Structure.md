@@ -27,8 +27,7 @@
 |title|Text|A summary description or title that is used to identify the data-series in query selections|
 |description|Text|A longer description providing a meaningful definition of the data-series|
 |unit_of_measure|A look-up value|A code defining the unit of measure used by all values in this data series|
-|sector|A look-up value|A code that defines the sector classification of this series|
-|keywords|Text|A semicolon delimited list of words that refine the sector classification of this series|
+|tags|Text|A semicolon delimited list of words that define sectors and other key words useful for filtering|
 |source|Text|A free text note on the source (or sources) of data|
 |note|Text|A free-text note for comments or explanations|
 
@@ -40,6 +39,7 @@
 |filename|Text|Name of uploaded file|
 |title|Text|A summary description or title that is used to identify the dataset in metadata queries|
 |description|Text|A longer description providing a meaningful definition of the dataset|
+|tags|Text|A semicolon delimited list of words that define sectors and other key words useful for filtering|
 |data-series|Text|A semi-colon delimited list of data series contributed to by this dataset|
 |source|Text|A free text note on the source (or sources) of data|
 |note|Text|A free-text note for comments or explanations|
